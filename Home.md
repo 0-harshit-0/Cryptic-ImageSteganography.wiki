@@ -1,10 +1,10 @@
 ## Welcome to the Cryptic wiki!
 
-If you are facing **_issues_** and this **_guide_** is not able to solve it, please raise an [issue](https://github.com/0-harshit-0/Steganography/issues). I will look into it ASAP :monocle_face:
+If you are having some **_problems_** and this **_guide_** is not able to solve it, please raise an [issue](https://github.com/0-harshit-0/Steganography/issues). I will look into it ASAP :monocle_face:
 
 ***
 
-### Get started with the script on your terminal
+### Get started with the script on your terminal (not working, please use the web version instead)
 
 #### Pre-requisites:
 * Python3 (latest version)
@@ -31,10 +31,12 @@ If you are facing **_issues_** and this **_guide_** is not able to solve it, ple
 > It will be good to have a basic understanding of Linux or you can head over to the [GUI guide](https://github.com/0-harshit-0/Steganography/wiki#gui-computercomputer_mouse)
 
 - Head over to [Cryptic application](http://0harshit0.pythonanywhere.com/).
-##### To encode/hide a file inside another image file, type: ` cryptic -e `
-- Select the file, you want to hide and then type: ` y `
+##### To encode/hide a file inside another image file,
+- type: ` cryptic -e ` and press enter.
+- Select the file, you want to hide and then type: ` y ` and hit enter
 - Now select the image in which you would like to hide the file.
-##### To decode/unhide a file from an image file, type: ` cryptic -d `
+##### To decode/unhide a file from an image file,
+- type: ` cryptic -d ` and press enter
 - Select the image and wait for it complete.
 
 > Once the encoding and decoding process finishes, a new file will be automatically downloaded (big files will take more time).
@@ -45,9 +47,9 @@ If you are facing **_issues_** and this **_guide_** is not able to solve it, ple
 - Head over to [Cryptic application](http://0harshit0.pythonanywhere.com/GUI).
 ##### To encode/hide a file inside the image file.
 - Select the file, you want to hide in the first field.
-- Select the image in the second field and press the hide/encode button.
+- Select the image in the second field and click on the hide/encode button.
 ##### To decode/unhide.
--  Select the image and wait for it complete.
+-  Select the image and click on the unhide button.
 
 > Once the encoding and decoding process finishes, a new file will be automatically downloaded (big files will take more time).
 
