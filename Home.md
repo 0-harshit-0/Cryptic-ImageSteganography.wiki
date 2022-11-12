@@ -1,6 +1,6 @@
 ## Welcome to the Cryptic wiki!
 
-If you are having some **_problems_** and this **_guide_** is not able to solve it, please raise an [issue](https://github.com/0-harshit-0/Steganography/issues). I will look into it ASAP :monocle_face:
+If you are having some **_problem_** and this **_guide_** is not able to solve it, please raise an [issue](https://github.com/0-harshit-0/Steganography/issues). I will look into it ASAP :monocle_face:
 
 ***
 
